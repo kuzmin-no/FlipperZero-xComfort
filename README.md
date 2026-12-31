@@ -39,7 +39,7 @@ To calibrate the frequency:
 
 Note that the internal and external CC1101 modules will require different **Freq calib.** values.
 
-### Calibration Using an SDR or Spectrum Analyzer
+**Calibration Using an SDR or Spectrum Analyzer**
 
 If you have an SDR (such as HackRF One or RTL-SDR) or a spectrum analyzer, you can use it to verify the transmitted frequency.
 
