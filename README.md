@@ -49,7 +49,7 @@ Press **OK** while **Freq calib.** is selected to start continuous radio transmi
 
 ## Functionality
 
-### Discover
+**Discover**
 
 The **Discover** option attempts to identify nearby xComfort devices and retrieve information such as:
 
@@ -64,7 +64,7 @@ Once a device has been discovered, the following operations are available:
 - **Dump EEPROM**: Attempt to read the first 8,192 bytes of the device's EEPROM and save the data to a file on the SD card.
 - **Clear password**: Remove the existing password from the device.
 
-### Sniffer
+**Sniffer**
 
 The **Sniffer** option allows you to:
 
@@ -72,6 +72,6 @@ The **Sniffer** option allows you to:
 - Save captured frames to a text file on the SD card.
 - Replay a selected radio frame by pressing and holding the **OK** button.
 
-### Saved
+**Saved**
 
 The **Saved** option allows you to open previously captured traffic files stored on the SD card.
