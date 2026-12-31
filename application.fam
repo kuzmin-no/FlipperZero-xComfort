@@ -1,0 +1,13 @@
+App(
+    appid="xcomfort",
+    name="xComfort",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="xcomfort_app",
+    requires=["gui", "storage", "dialogs"],
+    stack_size=8 * 1024,
+    sources=["*.c*"],
+    fap_category="Sub-GHz",
+    fap_icon="xcomfort_10px.png",
+    fap_version="1.0",
+    fap_description="Discover xComfort devices, capture, save and send frames",
+)
